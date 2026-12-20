@@ -72,8 +72,8 @@ flowchart TB
 ## Quick start
 
 ```bash
-git clone https://github.com/christian1-malonga/AI_PROJECT.git
-cd AI_PROJECT
+git clone https://github.com/christian1-malonga/gemini-studio.git
+cd gemini-studio
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -109,7 +109,7 @@ pytest
 ## Project structure
 
 ```
-AI_PROJECT/
+gemini-studio/
 ├── app.py                    Streamlit interface
 ├── gemini_studio/
 │   └── core.py               ask, ChatSession, describe_image
